@@ -1,0 +1,27 @@
+.form {
+  max-width: 400px;
+}
+a {
+  text-decoration: none;
+}
+.form-control:focus {
+  box-shadow: none !important;
+  border-color: #dee2e6;
+}
+.btn-green {
+  background-color: #42b72a;
+}
+.btn-green:hover {
+  background-color: darkgreen;
+}
+
+@media screen and (min-width: 768px) {
+  .Facebook h1 {
+    font-size: 4.5rem;
+  }
+}
+@media (max-width: 767px) {
+  .Facebook h1 {
+    font-size: 3.5rem;
+  }
+}
